@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<title>COMPOUND 360 | إدارة وتشغيل الكمباوند</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#17253a;--line:#26364d;--text:#edf3fb;--muted:#91a2b9;--blue:#56a5ff;--cyan:#55d6d0;--gold:#f5bd62;--green:#5bd6a2;--red:#ff7777}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% -10%,#1b3656 0,transparent 32%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;min-height:100vh}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1250px;margin:auto;padding:18px 16px 90px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#277acb,#1c3350);display:grid;place-items:center;font-weight:900;letter-spacing:-1px;box-shadow:0 8px 25px #0005}.brand h1{font-size:18px;margin:0;letter-spacing:1px}.brand p{margin:3px 0 0;color:var(--muted);font-size:11px}.date{font-size:12px;color:var(--muted);text-align:left}.hero{background:linear-gradient(120deg,#18304c,#111c2e 65%);border:1px solid #2b4562;border-radius:22px;padding:22px;margin-bottom:18px;position:relative;overflow:hidden}.hero:after{content:"360";position:absolute;left:18px;top:-20px;font-size:100px;font-weight:900;color:#fff08;opacity:.045}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:1.4px;font-weight:700}.hero h2{margin:8px 0;font-size:25px}.hero p{margin:0;color:#b4c3d6;font-size:13px;line-height:1.8;max-width:650px}.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.btn{border:0;border-radius:11px;padding:11px 15px;background:var(--blue);color:#071426;font-weight:800;font-size:13px}.btn.secondary{background:#263a54;color:var(--text);border:1px solid #3b526e}.btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 20px}.stat,.panel,.dept{background:linear-gradient(150deg,#152238,#101a2b);border:1px solid var(--line);border-radius:16px}.stat{padding:15px}.stat .label{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:27px;margin:7px 0 2px}.stat small{color:#8295ad;font-size:11px}.layout{display:grid;grid-template-columns:1.45fr .9fr;gap:15px}.panel{padding:17px;margin-bottom:15px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.panel h3{margin:0;font-size:16px}.muted{color:var(--muted);font-size:12px}.link{color:var(--blue);background:none;border:0;font-size:12px}.dept-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.dept{padding:13px 10px;text-align:right;min-height:95px;transition:.15s}.dept:active{transform:scale(.98)}.dept .ico{font-size:20px}.dept b{display:block;font-size:12px;margin:8px 0 3px}.dept small{color:var(--muted);font-size:10px}.pill{display:inline-block;border-radius:20px;padding:4px 8px;font-size:10px;background:#23364e;color:#b8cce2}.pill.pending{background:#49381d;color:#ffd28a}.pill.done{background:#173d35;color:#8be5bd}.pill.late{background:#48272c;color:#ffaaaa}.list{display:flex;flex-direction:column;gap:8px}.item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px;border:1px solid #26374d;border-radius:12px;background:#101b2c}.item-main{min-width:0}.item b{display:block;font-size:12px;margin-bottom:4px}.item small{color:var(--muted);font-size:10px}.empty{color:var(--muted);font-size:12px;padding:18px;text-align:center;border:1px dashed #34465e;border-radius:12px}.nav{position:fixed;bottom:0;left:0;right:0;background:#0d1727ee;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5;padding:8px 5px calc(8px + env(safe-area-inset-bottom))}.navin{display:flex;gap:4px;max-width:700px;width:100%;justify-content:space-around}.nav button{background:none;border:0;color:var(--muted);font-size:10px;padding:6px 10px;border-radius:10px;display:grid;gap:4px;justify-items:center}.nav button span{font-size:18px}.nav button.active{color:var(--blue);background:#1c3048}.page{display:none}.page.active{display:block}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:var(--muted)}input,select,textarea{width:100%;background:#0d1726;border:1px solid #30425a;border-radius:10px;padding:11px;color:var(--text);outline:none}textarea{min-height:82px;resize:vertical}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.section-title{margin:22px 0 12px;font-size:17px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.toolbar input{flex:1;min-width:150px}.report-box{padding:14px;background:#0d1726;border:1px solid var(--line);border-radius:13px;margin-top:10px}.report-box strong{font-size:23px;display:block;margin:6px 0}.bar{height:7px;background:#26364d;border-radius:8px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));width:0}.modalback{display:none;position:fixed;inset:0;background:#0009;z-index:10;align-items:center;justify-content:center;padding:15px}.modalback.show{display:flex}.modal{background:#142238;border:1px solid #38506c;border-radius:18px;padding:18px;width:min(520px,100%);max-height:90vh;overflow:auto}.modal h3{margin:0 0 15px}.close{float:left;background:none;border:0;color:var(--muted);font-size:22px}.footnote{font-size:10px;color:#788ba3;line-height:1.7;margin-top:12px}.danger{color:#ff9a9a}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.dept-grid{grid-template-columns:repeat(2,1fr)}.hero h2{font-size:21px}.date{max-width:105px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">C360</div><div><h1>COMPOUND 360</h1><p>FACILITY MANAGEMENT SYSTEM</p></div></div>
+ <div class="date" id="today"></div>
+</header>
+<section class="hero">
+ <div class="eyebrow">ADMINISTRATIVE CONTROL CENTER</div>
+ <h2>أهلاً بك في مركز إدارة الكمباوند</h2>
+ <p>منصة موحدة لمتابعة التشغيل والإدارات والطلبات والموافقات، مع تقارير يومية وأسبوعية وشهرية.</p>
+ <div class="hero-actions"><button class="btn" onclick="openModal('task')">＋ تسجيل مهمة</button><button class="btn secondary" onclick="openModal('approval')">＋ طلب للموافقة</button></div>
+</section>
+<div id="dashboard" class="page active">
+ <div class="stats">
+  <div class="stat"><div class="label">إجمالي المهام</div><strong id="sTasks">0</strong><small>المسجلة في النظام</small></div>
+  <div class="stat"><div class="label">مهام مفتوحة</div><strong id="sOpen">0</strong><small>تحتاج متابعة</small></div>
+  <div class="stat"><div class="label">طلبات بانتظارك</div><strong id="sPending">0</strong><small>لم يتم اعتمادها</small></div>
+  <div class="stat"><div class="label">مهام مكتملة</div><strong id="sDone">0</strong><small>تم إنجازها</small></div>
+ </div>
+ <div class="layout">
+  <div>
+   <section class="panel"><div class="panel-head"><h3>الإدارات التشغيلية</h3><span class="muted">14 إدارة</span></div><div class="dept-grid" id="deptGrid"></div></section>
+   <section class="panel"><div class="panel-head"><h3>آخر المهام المسجلة</h3><button class="link" onclick="showPage('tasks')">عرض الكل</button></div><div id="recentTasks" class="list"></div></section>
+  </div>
+  <div>
+   <section class="panel"><div class="panel-head"><h3>الموافقات المطلوبة</h3><button class="link" onclick="showPage('approvals')">عرض الكل</button></div><div id="recentApprovals" class="list"></div></section>
+   <section class="panel"><div class="panel-head"><h3>ملخص التشغيل</h3><span class="pill">مباشر</span></div><div class="report-box"><span class="muted">نسبة إنجاز المهام</span><strong id="completion">0%</strong><div class="bar"><i id="completionBar"></i></div></div><div class="report-box"><span class="muted">طلبات تنتظر الاعتماد</span><strong id="pendingSummary">0</strong><small class="muted">تحتاج مراجعتك قبل التنفيذ</small></div></section>
+  </div>
+ </div>
+</div>
+<section id="tasks" class="page">
+ <div class="panel-head"><h3>إدارة المهام والتشغيل</h3><button class="btn" onclick="openModal('task')">＋ مهمة جديدة</button></div>
+ <div class="toolbar"><input id="taskSearch" placeholder="ابحث عن مهمة أو إدارة..." oninput="renderTasks()"><select id="taskFilter" onchange="renderTasks()"><option value="">كل الحالات</option><option>مفتوحة</option><option>قيد التنفيذ</option><option>مكتملة</option><option>متأخرة</option></select></div>
+ <div id="tasksList" class="list"></div>
+</section>
+<section id="approvals" class="page">
+ <div class="panel-head"><h3>مركز الموافقات</h3><button class="btn" onclick="openModal('approval')">＋ طلب جديد</button></div>
+ <p class="muted">كل الطلبات تسجل هنا لتراجعها وتعتمدها أو ترفضها قبل التنفيذ.</p>
+ <div class="toolbar"><select id="approvalFilter" onchange="renderApprovals()"><option value="">كل الطلبات</option><option>بانتظار الموافقة</option><option>تمت الموافقة</option><option>مرفوض</option></select></div>
+ <div id="approvalsList" class="list"></div>
+</section>
+<section id="reports" class="page">
+ <div class="panel-head"><h3>التقارير الإدارية</h3><button class="btn secondary" onclick="exportCSV()">تصدير CSV</button></div>
+ <div class="toolbar"><select id="reportPeriod" onchange="renderReports()"><option value="day">تقرير اليوم</option><option value="week">التقرير الأسبوعي</option><option value="month" selected>التقرير الشهري</option></select></div>
+ <div class="stats"><div class="stat"><div class="label">المهام</div><strong id="rTasks">0</strong></div><div class="stat"><div class="label">المكتمل</div><strong id="rDone">0</strong></div><div class="stat"><div class="label">المفتوح</div><strong id="rOpen">0</strong></div><div class="stat"><div class="label">طلبات الموافقة</div><strong id="rApproval">0</strong></div></div>
+ <section class="panel"><h3>ملخص حسب الإدارة</h3><div id="deptReport" class="list" style="margin-top:12px"></div></section>
+ <p class="footnote">التقارير في هذه النسخة تعتمد على البيانات التي تسجلها داخل هذا الجهاز. يمكن تصديرها وحفظها كملف CSV.</p>
+</section>
+<section id="departments" class="page">
+ <div class="panel-head"><h3>دليل الإدارات</h3><span class="muted">هيكل التشغيل</span></div><div class="dept-grid" id="deptFull"></div>
+ <section class="panel" style="margin-top:15px"><h3>ملاحظات تنظيمية</h3><p class="muted">يمكن تخصيص مسؤول ومؤشرات أداء ونماذج متابعة مستقلة لكل إدارة في مرحلة التطوير التالية.</p></section>
+</section>
+</div>
+<nav class="nav"><div class="navin">
+ <button class="active" data-page="dashboard" onclick="showPage('dashboard')"><span>⌂</span>الرئيسية</button>
+ <button data-page="tasks" onclick="showPage('tasks')"><span>☷</span>المهام</button>
+ <button data-page="approvals" onclick="showPage('approvals')"><span>✓</span>الموافقات</button>
+ <button data-page="reports" onclick="showPage('reports')"><span>▥</span>التقارير</button>
+ <button data-page="departments" onclick="showPage('departments')"><span>▦</span>الإدارات</button>
+</div></nav>
+<div class="modalback" id="modalback" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="close" onclick="closeModal()">×</button><div id="modalContent"></div></div></div>
+<script>
+const departments=[
+["الصيانة","🔧","الأعطال والصيانة الوقائية وأوامر الشغل"],["النظافة","🧹","خطط النظافة والتفتيش"],["الأمن والحراسة","🛡️","الورديات والحوادث ونقاط الحراسة"],["الزراعة واللاندسكيب","🌳","الري والحدائق والزراعة"],["الإدارة والموارد البشرية","👥","العاملون والحضور والإجازات"],["خدمة العملاء وشكاوى السكان","🎧","الشكاوى والطلبات ورضا السكان"],["المخازن والمشتريات","📦","الأصناف والصرف والشراء"],["حمامات السباحة والنادي","🏊","التشغيل والفحص والسلامة"],["إدارة الجراجات","🚗","المواقف والتصاريح والإشغالات"],["إدارة المقاولين","👷","العقود والأعمال والتقييم"],["المكافحة","🪲","مكافحة الحشرات والزيارات"],["قسم الحركة","🚐","السيارات والسائقون والوقود"],["سكن الموظفين","🏠","التسكين والغرف والتفتيش"],["قسم الضيافة","☕","الاستقبال وتجهيز الضيافة"]];
+let tasks=JSON.parse(localStorage.getItem("c360_tasks")||"[]"), approvals=JSON.parse(localStorage.getItem("c360_approvals")||"[]");
+const $=id=>document.getElementById(id), save=()=>{localStorage.setItem("c360_tasks",JSON.stringify(tasks));localStorage.setItem("c360_approvals",JSON.stringify(approvals));renderAll()};
+const dateNow=()=>new Date().toISOString().slice(0,10), fmt=d=>new Date(d+"T12:00:00").toLocaleDateString("ar-EG");
+$("today").textContent=new Date().toLocaleDateString("ar-EG",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
+function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="reports")renderReports();if(id==="tasks")renderTasks();if(id==="approvals")renderApprovals();window.scrollTo(0,0)}
+function deptCards(target){$(target).innerHTML=departments.map(([n,ic,desc])=>`<button class="dept" onclick="openDept('${n.replace(/'/g,"\\'")}')"><span class="ico">${ic}</span><b>${n}</b><small>${desc}</small></button>`).join("")}
+function openDept(n){showPage("tasks");$("taskSearch").value=n;renderTasks()}
+function openModal(type){let isTask=type==="task";$("modalContent").innerHTML=isTask?`<h3>تسجيل مهمة تشغيلية</h3><form id="entryForm" class="formgrid"><div class="field full"><label>عنوان المهمة *</label><input name="title" required placeholder="مثال: فحص لوحة الكهرباء بالمبنى A"></div><div class="field"><label>الإدارة *</label><select name="dept" required>${departments.map(d=>`<option>${d[0]}</option>`).join("")}</select></div><div class="field"><label>الأولوية</label><select name="priority"><option>عادية</option><option>عاجلة</option><option>حرجة</option></select></div><div class="field"><label>تاريخ الاستحقاق</label><input name="due" type="date" value="${dateNow()}"></div><div class="field"><label>الحالة</label><select name="status"><option>مفتوحة</option><option>قيد التنفيذ</option><option>مكتملة</option></select></div><div class="field full"><label>تفاصيل وملاحظات</label><textarea name="notes" placeholder="اكتب التفاصيل أو الموقع أو المطلوب..."></textarea></div><div class="field full"><button class="btn">حفظ المهمة</button></div></form>`:`<h3>إضافة طلب للموافقة</h3><form id="entryForm" class="formgrid"><div class="field full"><label>موضوع الطلب *</label><input name="title" required placeholder="مثال: طلب شراء مستلزمات النظافة"></div><div class="field"><label>نوع الطلب</label><select name="type"><option>طلب شراء</option><option>مصروف</option><option>إجازة</option><option>صيانة / مقاول</option><option>عهدة</option><option>طلب إداري آخر</option></select></div><div class="field"><label>الإدارة المعنية</label><select name="dept">${departments.map(d=>`<option>${d[0]}</option>`).join("")}</select></div><div class="field"><label>القيمة التقديرية (اختياري)</label><input name="amount" type="number" min="0" step="0.01" placeholder="0"></div><div class="field"><label>تاريخ الطلب</label><input name="date" type="date" value="${dateNow()}"></div><div class="field full"><label>التفاصيل والمبررات</label><textarea name="notes" placeholder="سبب الطلب والتفاصيل..."></textarea></div><div class="field full"><button class="btn">إرسال للموافقة</button></div></form>`;
+$("modalback").classList.add("show");$("entryForm").onsubmit=e=>{e.preventDefault();let x=Object.fromEntries(new FormData(e.target).entries());if(isTask){tasks.unshift({...x,id:Date.now(),created:dateNow()})}else{approvals.unshift({...x,id:Date.now(),status:"بانتظار الموافقة",created:dateNow()})}closeModal();save()};
+}
+function closeModal(){$("modalback").classList.remove("show")}
+function statusPill(s){let c=s==="مكتملة"||s==="تمت الموافقة"?"done":s==="متأخرة"||s==="مرفوض"?"late":"pending";return `<span class="pill ${c}">${s}</span>`}
+function taskHTML(t){let late=t.status!=="مكتملة"&&t.due&&t.due<dateNow();return `<div class="item"><div class="item-main"><b>${esc(t.title)}</b><small>${esc(t.dept)} · الاستحقاق: ${t.due?fmt(t.due):"غير محدد"} ${t.notes?"· "+esc(t.notes):""}</small></div><div style="display:grid;gap:6px;justify-items:end">${statusPill(late?"متأخرة":t.status)}<select aria-label="تحديث الحالة" style="padding:5px;font-size:10px;width:auto" onchange="updateTask(${t.id},this.value)"><option ${t.status==="مفتوحة"?"selected":""}>مفتوحة</option><option ${t.status==="قيد التنفيذ"?"selected":""}>قيد التنفيذ</option><option ${t.status==="مكتملة"?"selected":""}>مكتملة</option></select></div></div>`}
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function updateTask(id,s){tasks=tasks.map(t=>t.id===id?{...t,status:s}:t);save()}
+function renderTasks(){let q=($("taskSearch")?.value||"").toLowerCase(),f=$("taskFilter")?.value||"";let arr=tasks.filter(t=>(t.title+" "+t.dept).toLowerCase().includes(q)&&(!f||(f==="متأخرة"?(t.status!=="مكتملة"&&t.due&&t.due<dateNow()):t.status===f)));$("tasksList").innerHTML=arr.length?arr.map(taskHTML).join(""):`<div class="empty">لا توجد مهام مطابقة. ابدأ بتسجيل مهمة جديدة.</div>`}
+function approvalHTML(a){return `<div class="item"><div class="item-main"><b>${esc(a.title)}</b><small>${esc(a.type)} · ${esc(a.dept)} · ${fmt(a.date||a.created)}${a.amount?" · "+Number(a.amount).toLocaleString("ar-EG")+"":" "}</small>${a.notes?`<small>${esc(a.notes)}</small>`:""}</div><div style="display:grid;gap:6px;justify-items:end">${statusPill(a.status)}${a.status==="بانتظار الموافقة"?`<div style="display:flex;gap:4px"><button class="btn" style="padding:6px 8px;font-size:10px" onclick="decide(${a.id},'تمت الموافقة')">اعتماد</button><button class="btn secondary" style="padding:6px 8px;font-size:10px" onclick="decide(${a.id},'مرفوض')">رفض</button></div>`:""}</div></div>`}
+function decide(id,s){approvals=approvals.map(a=>a.id===id?{...a,status:s,decided:dateNow()}:a);save()}
+function renderApprovals(){let f=$("approvalFilter")?.value||"",arr=approvals.filter(a=>!f||a.status===f);$("approvalsList").innerHTML=arr.length?arr.map(approvalHTML).join(""):`<div class="empty">لا توجد طلبات في هذا التصنيف.</div>`}
+function within(d,period){if(!d)return false;let dt=new Date(d+"T12:00:00"),now=new Date();if(period==="day")return d===dateNow();let diff=(now-dt)/86400000;return period==="week"?diff>=0&&diff<7:dt.getMonth()===now.getMonth()&&dt.getFullYear()===now.getFullYear()}
+function renderReports(){let p=$("reportPeriod").value,arr=tasks.filter(t=>within(t.created,p)),done=arr.filter(t=>t.status==="مكتملة").length,open=arr.length-done,ap=approvals.filter(a=>within(a.created,p));$("rTasks").textContent=arr.length;$("rDone").textContent=done;$("rOpen").textContent=open;$("rApproval").textContent=ap.length;$("deptReport").innerHTML=departments.map(d=>{let n=arr.filter(t=>t.dept===d[0]).length,ok=arr.filter(t=>t.dept===d[0]&&t.status==="مكتملة").length;return `<div class="item"><div class="item-main"><b>${d[0]}</b><small>${ok} مكتملة من ${n} مهمة</small></div><b>${n?Math.round(ok/n*100):0}%</b></div>`}).join("")}
+function exportCSV(){let rows=[["النوع","العنوان","الإدارة","الحالة","التاريخ","التفاصيل"],...tasks.map(t=>["مهمة",t.title,t.dept,t.status,t.created,t.notes||""]),...approvals.map(a=>["طلب موافقة",a.title,a.dept,a.status,a.created,a.notes||""])];let csv="\ufeff"+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\n");let blob=new Blob([csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Compound360-Report.csv";a.click();URL.revokeObjectURL(url)}
+function renderAll(){let done=tasks.filter(t=>t.status==="مكتملة").length,open=tasks.length-done,p=approvals.filter(a=>a.status==="بانتظار الموافقة").length;$("sTasks").textContent=tasks.length;$("sOpen").textContent=open;$("sPending").textContent=p;$("sDone").textContent=done;$("completion").textContent=(tasks.length?Math.round(done/tasks.length*100):0)+"%";$("completionBar").style.width=(tasks.length?done/tasks.length*100:0)+"%";$("pendingSummary").textContent=p;$("recentTasks").innerHTML=tasks.slice(0,5).map(taskHTML).join("")||`<div class="empty">لم يتم تسجيل مهام بعد.</div>`;$("recentApprovals").innerHTML=approvals.filter(a=>a.status==="بانتظار الموافقة").slice(0,4).map(approvalHTML).join("")||`<div class="empty">لا توجد موافقات معلقة.</div>`;renderTasks();renderApprovals();renderReports()}
+deptCards("deptGrid");deptCards("deptFull");renderAll();
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script>
+</body></html>

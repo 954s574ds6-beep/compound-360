@@ -1,0 +1,11 @@
+{
+  "name": "COMPOUND 360 - Facility Management",
+  "short_name": "Compound 360",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
